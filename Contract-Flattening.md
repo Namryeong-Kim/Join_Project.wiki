@@ -1,14 +1,17 @@
-slither-flat produces a flattened version of the codebase.
+`join-flat` produces a flattened version of the codebase.
 
 # Features
 Code flattening
-Support multiple [strategies](https://github.com/crytic/slither/wiki/Contract-Flattening#strategies)
-Support circular dependency
-Support all the compilation platforms (Truffle, embark, buidler, etherlime, ...).
-Usage
-slither-flat target
 
---contract ContractName: flatten only one contract (standalone file)
+***
+- Support multiple [strategies](https://github.com/Namryeong-Kim/Join_Project/wiki/Contract-Flattening)
+- Support circular dependency
+- Support all the compilation platforms (Truffle, embark, buidler, etherlime, ...).
+
+# Usage
+`join-flat` target
+
+- --contract ContractName: flatten only one contract (standalone file)
 Strategies
 slither-flat contains three strategies that can be specified with the --strategy flag:
 
