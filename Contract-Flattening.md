@@ -11,7 +11,7 @@
 - --contract ContractName: flatten only one contract (standalone file)
 
 # Strategies
-join-flat contains three strategies that can be specified with the `--strategy` flag:
+`join-flat` contains three strategies that can be specified with the `--strategy` flag:
 
 - `MostDerived`: Export all the most derived contracts (every file is standalone)
 - `OneFile`: Export all the contracts in one standalone file
